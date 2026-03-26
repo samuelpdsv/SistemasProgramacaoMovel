@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>São Luís</title>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="title-block">
+        <h1>São Luís</h1>
+        <p>Os cartões postais de uma das mais belas cidades insulares na costa do Nordeste.</p>
+        <a href="#" class="btn-view">Ver imagens</a>
+      </div>
+      <section class="hero-card" aria-label="Arte de destaque">
+        <div class="art" aria-hidden="true">
+          <div class="pill"></div>
+          <div class="pill" style="height: 160px; width: 28%;"></div>
+          <div class="pill" style="height: 140px; width: 24%;"></div>
+        </div>
+      </section>
+    </header>
+
+    <main class="content">
+      <article class="placeholder" id="foto-principal"><img src="images/palacioLeoes.jpg" alt="Palácio dos Leões"></article>
+      <aside class="placeholder placeholder-small" id="mini-galeria">Palácio dos Leões é o edifício-sede do governo do estado brasileiro do Maranhão. Localiza-se no centro histórico da cidade de São Luís, na área designada Patrimônio Mundial pela UNESCO.</aside>
+    </main>
+  </div>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+        .then((registration) => console.log('Service worker registrado.', registration))
+        .catch((error) => console.warn('Falha ao registrar service worker:', error));
+    }
+  </script>
+</body>
+</html>
